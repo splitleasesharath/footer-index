@@ -29,7 +29,7 @@ const defaultColumns: FooterColumn[] = [
       { text: 'List Property Now', url: 'https://app.split.lease/signup-login' },
       { text: 'How to List', url: 'https://app.split.lease/host-step-by-step-guide-to-list' },
       { text: 'Legal Section', url: 'https://app.split.lease/policies/cancellation-and-refund-policy' },
-      { text: 'Guarantees', url: 'https://app.split.lease/host-guarantees' },
+      { text: 'Guarantees', url: 'https://app.split.lease/host-guarantee' },
       { text: 'Free House Manual', url: 'https://app.split.lease/demo-house-manual' }
     ]
   },
@@ -45,10 +45,10 @@ const defaultColumns: FooterColumn[] = [
   {
     title: 'Company',
     links: [
-      { text: 'About Periodic Tenancy', url: 'https://app.split.lease/periodic-tenancy' },
-      { text: 'About the Team', url: 'https://app.split.lease/team' },
+      { text: 'About Periodic Tenancy', url: 'https://app.split.lease/faq?question=Guest&answer=1692211080963x751695924087252700' },
+      { text: 'About the Team', url: 'https://app.split.lease/about-us' },
       { text: 'Careers at Split Lease', url: 'https://app.split.lease/careers' },
-      { text: 'View Blog', url: 'https://app.split.lease/blog' }
+      { text: 'View Blog', url: 'https://app.split.lease/knowledge-base/1676496004548x830972865850585500' }
     ]
   }
 ];
